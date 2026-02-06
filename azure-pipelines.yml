@@ -6,6 +6,5 @@ pool:
 steps:
 - script: |
     echo "Hello World from Azure DevOps Pipeline"
-    echo "Build.SourceBranch=$(Build.SourceBranch)"
-    echo "Build.BuildId=$(Build.BuildId)"
+    echo "message=${{ parameters.message }}"
   displayName: 'Hello World'
