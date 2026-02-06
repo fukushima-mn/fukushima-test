@@ -1,0 +1,11 @@
+trigger: none
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+steps:
+- script: |
+    echo "Hello World from Azure DevOps Pipeline"
+    echo "Build.SourceBranch=$(Build.SourceBranch)"
+    echo "Build.BuildId=$(Build.BuildId)"
+  displayName: 'Hello World'
