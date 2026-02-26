@@ -1,5 +1,10 @@
 trigger: none
 
+parameters:
+- name: message
+  type: string
+  default: 'Hello (default)'
+
 pool:
   vmImage: 'ubuntu-latest'
 
